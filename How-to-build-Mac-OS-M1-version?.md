@@ -12,7 +12,7 @@ Homebrew (this must be installed after Xcode Command Line Tools)
 
 CMake 2.4 or later, available [here](https://cmake.org/download/)
 
-libjpeg FluidSynth, OpenAL-Soft, libsndfile, mpg123, openssl (for playing multiplayer), SDL2 (note that OpenAL-Soft is different from the OpenAL framework already provided by Apple, not compatible with Zandronum).
+libjpeg FluidSynth, OpenAL-Soft, libsndfile, mpg123, openssl (for playing multiplayer) and SDL (note that OpenAL-Soft is different from the OpenAL framework already provided by Apple, not compatible with Zandronum).
 
 ## Installing depencies
 In case you don't have Xcode Command Line Tools, this can be installed with this command line on the terminal:
