@@ -1,15 +1,22 @@
 This is how I compile Mac OS using M1 CPU.
 ## Requirements
 A Mac computer supporting OpenGL 3.3 and above.
-Mac OS X 11.0 Big Sur and above (This is for ARM based only but if you're looking for Intel one it will be [here](https://zandronum.com/download) )
+
+Mac OS X 11.0 Big Sur and above (This is for ARM based only but if you're looking for Intel one it will be [here](https://zandronum.com/download))
+
 Xcode 12.1 and above, the latest one is available [here](https://developer.apple.com/xcode/) (requires free registration)
+
 Xcode Command Line Tools, which contains the compilers and git tools
+
 Homebrew (this must be installed after Xcode Command Line Tools)
+
 CMake 2.4 or later, available [here](https://cmake.org/download/)
+
 libjpeg FluidSynth, OpenAL-Soft, libsndfile, mpg123 and openssl (for playing multiplayer) (note that OpenAL-Soft is different from the OpenAL framework already provided by Apple, not compatible with Zandronum).
 
 ## Installing depencies
 In case you don't have Xcode Command Line Tools, this can be installed with this command line on the terminal:
+
 `xcode-select --install`
 
 For Homebrew, just follow the instructions at Install Homebrew section [Here](https://brew.sh/).
@@ -17,11 +24,13 @@ For Homebrew, just follow the instructions at Install Homebrew section [Here](ht
 To install the jpeg and sound packages, copy and paste the following to the terminal:
 
 `brew install jpeg-turbo fluid-synth openal-soft libsndfile mpg123 openssl`
+
 If in your Homebrew enviroment the package jpeg is already installed, then jpeg-turbo can be omitted, as it's equivalent.
 
 ## Compiling
 You can either grab it [here](https://github.com/doomjoshuaboy/zandronum-1), or install through brew:
-`brew install git`
+`brew install git`.
+
 And then:
 `git clone https://github.com/doomjoshuaboy/zandronum-1 zandronum`
 
