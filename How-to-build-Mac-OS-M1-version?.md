@@ -12,7 +12,7 @@ Homebrew (this must be installed after Xcode Command Line Tools)
 
 CMake 2.4 or later, available [here](https://cmake.org/download/)
 
-libjpeg FluidSynth, OpenAL-Soft, libsndfile, mpg123 and openssl (for playing multiplayer) (note that OpenAL-Soft is different from the OpenAL framework already provided by Apple, not compatible with Zandronum).
+libjpeg FluidSynth, OpenAL-Soft, libsndfile, mpg123, openssl (for playing multiplayer), SDL2 (note that OpenAL-Soft is different from the OpenAL framework already provided by Apple, not compatible with Zandronum).
 
 ## Installing depencies
 In case you don't have Xcode Command Line Tools, this can be installed with this command line on the terminal:
@@ -21,7 +21,7 @@ In case you don't have Xcode Command Line Tools, this can be installed with this
 
 For Homebrew, just follow the instructions at Install Homebrew section [Here](https://brew.sh/).
 
-To install the jpeg and sound packages, copy and paste the following to the terminal:
+To install the jpeg and other packages, copy and paste the following to the terminal:
 
 `brew install jpeg-turbo fluid-synth openal-soft libsndfile mpg123 openssl`
 
@@ -29,9 +29,11 @@ If in your Homebrew enviroment the package jpeg is already installed, then jpeg-
 
 ## Compiling
 You can either grab it [here](https://github.com/doomjoshuaboy/zandronum-1), or install through brew:
+
 `brew install git`.
 
 And then:
+
 `git clone https://github.com/doomjoshuaboy/zandronum-1 zandronum`
 
 When you run the CMake application, you will be greeted with a window asking for a source code path and a build directory. It is recommended that the build directory is created inside the source code.
